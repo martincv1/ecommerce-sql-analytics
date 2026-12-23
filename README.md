@@ -42,7 +42,7 @@ MAE is the average absolute difference between predicted and observed weekly sal
 
 All four methods underestimated the rise from mid-July to early August and overestimated the drop in the week of August 20. They rely on past sales, and the four-week average may be too slow to reflect rapid changes. A shorter window or inputs known before the forecast, such as scheduled promotions or holidays, might help. Those ideas would need a fresh evaluation. The late-August drop also coincides with sparser records near the end of the dataset, so its cause is uncertain.
 
-## Run locally
+## How to run locally
 
 With the nine CSVs in `data/` and the virtual environment active, run these commands from the project root.
 
